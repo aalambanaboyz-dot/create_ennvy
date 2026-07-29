@@ -1,0 +1,19 @@
+{
+  "name": "ennvy-uk-scraper",
+  "version": "1.0.0",
+  "description": "Server-side scraper for ennvy.com UK profiles with robots.txt, proxy, and retries",
+  "main": "scraper.js",
+  "license": "MIT",
+  "engines": {
+    "node": ">=16"
+  },
+  "dependencies": {
+    "axios": "^1.6.0",
+    "cheerio": "^1.0.0-rc.12",
+    "robots-parser": "^2.1.2",
+    "https-proxy-agent": "^5.0.0"
+  },
+  "scripts": {
+    "start": "node scraper.js"
+  }
+}
